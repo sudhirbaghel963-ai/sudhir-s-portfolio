@@ -134,6 +134,7 @@ export const SeoHead = () => {
     // Standard Meta Tags
     updateMeta('name', 'description', currentSeo.description);
     updateMeta('name', 'keywords', currentSeo.keywords);
+    updateMeta('name', 'google-site-verification', 'sfxBU7cMJ4D9lDWGf5L3nPrJY-_okiOp6AolkeK7wAM');
 
     // Open Graph Meta Tags
     updateMeta('property', 'og:title', currentSeo.title);
