@@ -4,31 +4,31 @@ import { GraduationCap, Award, BookOpen, Database, Calendar } from 'lucide-react
 const TIMELINE_DATA = [
   {
     icon: GraduationCap,
-    status: 'Ongoing • 2022 – Present',
-    title: 'B.Tech, AI & Machine Learning',
-    institution: 'Tulsiramji Gaikwad-Patil College of Engineering & Technology (TGPCET), Nagpur',
-    description: 'Specializing in deep learning architectures, neural networks, predictive modeling, and full-stack software integration. Leading student engineering projects and conducting workshops on modern web development.'
+    status: 'Ongoing • Degree Track',
+    title: 'B.Tech, Artificial Intelligence & Machine Learning',
+    institution: 'Tulsiramji Gaikwad Patil College of Engineering and Technology (TGPCET), Mohgaon, Wardha Road, Nagpur',
+    description: 'Core coursework and self-study: Data Science, Python Programming, Data Structures & Algorithms, Machine Learning, and Next-Generation Databases. Leading student engineering initiatives and building applied enterprise models.'
   },
   {
     icon: Award,
-    status: 'Professional Certification • 2023',
-    title: 'Google Data Analytics Certification',
-    institution: 'Google Career Certificates / Coursera',
-    description: 'Comprehensive training in data cleaning, SQL query optimization, data visualization (Tableau, R), and data-driven analytical decision making for business operations.'
+    status: 'Completed • Professional Credential',
+    title: 'Google Data Analytics Professional Certificate',
+    institution: 'Google Career Certificates / Coursera Track',
+    description: 'Comprehensive professional curriculum covering analytical frameworks, data cleaning, quantitative problem solving, SQL query optimization, R programming, and data visualization for enterprise decisions.'
   },
   {
     icon: BookOpen,
-    status: 'Advanced Foundation • 2022 – 2023',
+    status: 'Applied Engineering Track',
     title: 'Python Programming, Data Structures & Algorithms',
-    institution: 'Intensive Technical Track & Competitive Engineering',
-    description: 'Mastery over core algorithmic paradigms, time-space complexity optimization, object-oriented design patterns, and robust Python backend development.'
+    institution: 'Intensive Self-Study & Competitive Development Track',
+    description: 'Mastery over object-oriented design patterns, algorithmic optimization, time-space efficiency, and robust Python backend development for production systems.'
   },
   {
     icon: Database,
-    status: 'Specialized Track • 2023 – 2024',
+    status: 'Advanced Systems Specialization',
     title: 'Machine Learning & Next-Generation Databases',
-    institution: 'Applied Systems & Cloud Infrastructure',
-    description: 'Deep dive into vector databases (Pinecone, pgvector), NoSQL (MongoDB), SQL (PostgreSQL), and integrating LLM APIs for intelligent retrieval-augmented generation (RAG) applications.'
+    institution: 'Modern Cloud Infrastructure & RAG Architecture',
+    description: 'Deep specialization in vector databases, NoSQL/PostgreSQL synchronization, real-time data pipelines, and integrating intelligent AI agent APIs directly into enterprise web workflows.'
   }
 ];
 
@@ -41,7 +41,7 @@ export const EducationTimeline = () => {
           Education &amp; Credentials Timeline
         </h2>
         <p className="text-body section-subtitle">
-          A continuous pursuit of academic rigor and specialized practical certifications.
+          A rigorous blend of formal institutional education, professional credentials, and deep self-guided specialization.
         </p>
       </div>
 
