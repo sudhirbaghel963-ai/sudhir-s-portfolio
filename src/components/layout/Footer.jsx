@@ -68,10 +68,10 @@ const SocialIconTwitterX = () => (
 );
 
 const SOCIAL_LINKS = [
-  { name: 'GitHub', icon: SocialIconGitHub, url: 'https://github.com' },
-  { name: 'LinkedIn', icon: SocialIconLinkedIn, url: 'https://linkedin.com' },
-  { name: 'Instagram', icon: SocialIconInstagram, url: 'https://instagram.com' },
-  { name: 'Twitter / X', icon: SocialIconTwitterX, url: 'https://twitter.com' }
+  { name: 'GitHub', icon: SocialIconGitHub, url: 'https://github.com/sudhirbaghel963-ai' },
+  { name: 'LinkedIn', icon: SocialIconLinkedIn, url: 'https://www.linkedin.com/in/sudhir-baghel-29dc2005' },
+  { name: 'Instagram', icon: SocialIconInstagram, url: 'https://www.instagram.com/sudhir__292005' },
+  { name: 'Twitter / X', icon: SocialIconTwitterX, url: 'https://twitter.com/SudhirB292005' }
 ];
 
 const QUICK_LINKS = [
@@ -95,9 +95,30 @@ export const Footer = () => {
               <span>Sudhir Baghel</span>
               <span className="text-gold">.</span>
             </Link>
-            <p className="text-body" style={{ fontSize: '0.9375rem', marginBottom: '24px' }}>
+            <p className="text-body" style={{ fontSize: '0.9375rem', marginBottom: '16px' }}>
               Building fast, reliable, enterprise-grade software for Indian businesses — powered by modern AI-assisted engineering.
             </p>
+            <div style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', marginBottom: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <div>
+                <span style={{ color: 'var(--text-muted)' }}>Email: </span>
+                <a href="mailto:sudhirbaghel963@gmail.com" className="link-gold">sudhirbaghel963@gmail.com</a>
+              </div>
+              <div>
+                <span style={{ color: 'var(--text-muted)' }}>Phone: </span>
+                <a href="tel:+919096364294" className="link-gold">+91 9096364294</a>
+              </div>
+              <div style={{ marginTop: '4px' }}>
+                <a
+                  href="https://epic-studioco.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-gold font-display"
+                  style={{ fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '4px' }}
+                >
+                  <span>Visit EpicStudio →</span>
+                </a>
+              </div>
+            </div>
             <div className="footer-socials">
               {SOCIAL_LINKS.map((social) => {
                 const IconComponent = social.icon;
@@ -162,7 +183,7 @@ export const Footer = () => {
 
         {/* Copyright & Legal Bottom Row */}
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Alex Vance. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} Sudhir Baghel. All rights reserved.</span>
           <div style={{ display: 'flex', gap: '24px' }}>
             <span style={{ color: 'var(--text-muted)' }}>Privacy Policy</span>
             <span style={{ color: 'var(--text-muted)' }}>Terms of Service</span>

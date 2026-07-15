@@ -27,10 +27,17 @@ const SocialIconInstagram = () => (
   </svg>
 );
 
+const SocialIconTwitterX = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+  </svg>
+);
+
 const HERO_SOCIALS = [
-  { name: 'GitHub', icon: SocialIconGitHub, url: 'https://github.com/sudhirbaghel' },
-  { name: 'LinkedIn', icon: SocialIconLinkedIn, url: 'https://linkedin.com/in/sudhirbaghel' },
-  { name: 'Instagram', icon: SocialIconInstagram, url: 'https://instagram.com/sudhirbaghel' }
+  { name: 'GitHub', icon: SocialIconGitHub, url: 'https://github.com/sudhirbaghel963-ai' },
+  { name: 'LinkedIn', icon: SocialIconLinkedIn, url: 'https://www.linkedin.com/in/sudhir-baghel-29dc2005' },
+  { name: 'Instagram', icon: SocialIconInstagram, url: 'https://www.instagram.com/sudhir__292005' },
+  { name: 'Twitter / X', icon: SocialIconTwitterX, url: 'https://twitter.com/SudhirB292005' }
 ];
 
 export const HeroSection = () => {

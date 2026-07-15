@@ -63,15 +63,15 @@ const PERSON_SCHEMA = {
   "url": BASE_URL,
   "image": `${BASE_URL}/hero-portrait.jpg`,
   "sameAs": [
-    "https://linkedin.com/in/sudhirbaghel",
-    "https://instagram.com/sudhirbaghel",
-    "https://facebook.com/sudhirbaghel",
-    "https://github.com/sudhirbaghel"
+    "https://www.linkedin.com/in/sudhir-baghel-29dc2005",
+    "https://www.instagram.com/sudhir__292005",
+    "https://twitter.com/SudhirB292005",
+    "https://github.com/sudhirbaghel963-ai"
   ],
   "worksFor": {
     "@type": "Organization",
     "name": "EpicStudio",
-    "url": BASE_URL
+    "url": "https://epic-studioco.vercel.app/"
   },
   "alumniOf": {
     "@type": "EducationalOrganization",
@@ -90,7 +90,7 @@ const ORGANIZATION_SCHEMA = {
   "@type": "Organization",
   "@id": `${BASE_URL}/#organization`,
   "name": "EpicStudio",
-  "url": BASE_URL,
+  "url": "https://epic-studioco.vercel.app/",
   "logo": `${BASE_URL}/favicon.svg`,
   "founder": {
     "@type": "Person",
@@ -104,9 +104,10 @@ const ORGANIZATION_SCHEMA = {
     "addressCountry": "IN"
   },
   "sameAs": [
-    "https://linkedin.com/company/epicstudio",
-    "https://instagram.com/epicstudio",
-    "https://github.com/epicstudio"
+    "https://www.linkedin.com/in/sudhir-baghel-29dc2005",
+    "https://www.instagram.com/sudhir__292005",
+    "https://twitter.com/SudhirB292005",
+    "https://epic-studioco.vercel.app/"
   ]
 };
 

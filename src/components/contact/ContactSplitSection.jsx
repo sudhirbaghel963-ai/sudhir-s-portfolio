@@ -251,8 +251,8 @@ export const ContactSplitSection = () => {
               </div>
               <div>
                 <span className="detail-label font-display">Email Address</span>
-                <a href="mailto:sudhirbaghel.dev@gmail.com" className="detail-value link-gold">
-                  sudhirbaghel.dev@gmail.com
+                <a href="mailto:sudhirbaghel963@gmail.com" className="detail-value link-gold">
+                  sudhirbaghel963@gmail.com
                 </a>
               </div>
             </div>
@@ -263,8 +263,8 @@ export const ContactSplitSection = () => {
               </div>
               <div>
                 <span className="detail-label font-display">Phone &amp; WhatsApp</span>
-                <a href="tel:+919876543210" className="detail-value link-gold">
-                  +91 98765 43210
+                <a href="tel:+919096364294" className="detail-value link-gold">
+                  +91 9096364294
                 </a>
               </div>
             </div>
@@ -294,20 +294,39 @@ export const ContactSplitSection = () => {
             </div>
           </div>
 
+          {/* Agency Banner Card */}
+          <div style={{ marginTop: '24px', padding: '16px', borderRadius: '12px', background: 'rgba(232, 184, 75, 0.06)', border: '1px solid rgba(232, 184, 75, 0.2)', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <span style={{ fontFamily: 'var(--font-display)', fontSize: '0.9rem', fontWeight: 700, color: '#FFFFFF', display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <Sparkles size={16} className="text-gold" />
+              <span>Looking for a team?</span>
+            </span>
+            <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', margin: 0, lineHeight: 1.5 }}>
+              I lead custom software and enterprise web development projects through my agency, EpicStudio.
+            </p>
+            <a
+              href="https://epic-studioco.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--accent-gold)', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '4px', marginTop: '4px' }}
+            >
+              <span>Visit EpicStudio →</span>
+            </a>
+          </div>
+
           {/* Social Icons Strip */}
           <div className="info-social-wrapper">
             <span className="social-heading font-display">Connect Across the Web</span>
             <div className="info-social-icons">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="social-icon-btn">
+              <a href="https://github.com/sudhirbaghel963-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" className="social-icon-btn">
                 <SocialIconGitHub />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="social-icon-btn">
+              <a href="https://www.linkedin.com/in/sudhir-baghel-29dc2005" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" className="social-icon-btn">
                 <SocialIconLinkedIn />
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X Profile" className="social-icon-btn">
+              <a href="https://twitter.com/SudhirB292005" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X Profile" className="social-icon-btn">
                 <SocialIconTwitterX />
               </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile" className="social-icon-btn">
+              <a href="https://www.instagram.com/sudhir__292005" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile" className="social-icon-btn">
                 <SocialIconInstagram />
               </a>
             </div>
