@@ -5,9 +5,9 @@ const BASE_URL = 'https://sudhirbaghel.dev';
 
 const SEO_DATA = {
   '/': {
-    title: 'Sudhir Baghel | Full-Stack Developer & Founder, EpicStudio — Nagpur',
-    description: 'Sudhir Baghel is a full-stack developer and AI/ML engineer, founder of EpicStudio, building fast enterprise-grade web apps for Indian businesses in Nagpur.',
-    keywords: 'Sudhir Baghel, Sudhir Baghel web developer, EpicStudio founder, web developer Nagpur, full-stack developer Nagpur, AI-assisted software development India, React developer Nagpur, AI/ML engineer TGPCET',
+    title: 'Sudhir Baghel | Software Engineer & Founder, EpicStudio — Nagpur',
+    description: 'Sudhir Baghel is a software engineer and AI/ML specialist, founder of EpicStudio, building fast enterprise-grade web apps for Indian businesses in Nagpur.',
+    keywords: 'Sudhir Baghel, Sudhir Baghel software engineer, EpicStudio founder, software engineer Nagpur, full-stack developer Nagpur, AI-assisted software development India, React developer Nagpur, AI/ML engineer TGPCET',
     image: `${BASE_URL}/hero-portrait.jpg`,
     isHome: true
   },

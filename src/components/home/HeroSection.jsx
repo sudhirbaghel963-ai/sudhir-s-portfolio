@@ -110,7 +110,7 @@ export const HeroSection = () => {
               Sudhir <span className="shimmer-once text-gold">Baghel</span>—
             </motion.div>
             <motion.div variants={lineVariants} className="block leading-tight text-secondary font-semibold text-2xl md:text-3xl mt-1">
-              Full-Stack Developer &amp;
+              Software Engineer &amp;
             </motion.div>
             <motion.div variants={lineVariants} className="block leading-tight text-secondary font-semibold text-2xl md:text-3xl mt-1">
               Founder, EpicStudio
