@@ -71,7 +71,15 @@ export const BlogIndexPage = () => {
           {loading ? (
             <div className="col-span-3 py-16 text-center text-muted font-display text-lg">Loading published articles...</div>
           ) : posts.length === 0 ? (
-            <div className="col-span-3 py-16 text-center text-muted font-display text-lg">No published blog posts yet. Check back soon!</div>
+            <div className="col-span-3 py-20 px-6 card-surface rounded-2xl border border-white/10 text-center flex flex-col items-center justify-center gap-3">
+              <div className="w-14 h-14 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-2">
+                <Sparkles size={24} />
+              </div>
+              <h3 className="font-display font-bold text-xl text-white">No Published Articles Yet</h3>
+              <p className="text-secondary text-sm max-w-md">
+                We haven&apos;t published any blog posts or case studies just yet. Check back soon for deep dives on full-stack architecture and AI engineering!
+              </p>
+            </div>
           ) : (
             posts.map((post) => (
               <motion.div key={post.id} variants={cardVariants} className="h-full">

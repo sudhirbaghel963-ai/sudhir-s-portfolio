@@ -101,7 +101,6 @@ const LOCAL_STORAGE_PROJECTS_KEY = 'epicstudio_custom_projects_cache';
 const LOCAL_STORAGE_BLOG_KEY = 'epicstudio_custom_blog_cache';
 
 export const getProjects = async () => {
-  // First check if there are local customized items
   let cachedProjects = null;
   try {
     const raw = localStorage.getItem(LOCAL_STORAGE_PROJECTS_KEY);
@@ -116,22 +115,23 @@ export const getProjects = async () => {
         .from('projects')
         .select('*')
         .order('created_at', { ascending: false });
-      if (!error && data && data.length > 0) {
+      if (!error && Array.isArray(data)) {
         // Cache to local storage
         try { localStorage.setItem(LOCAL_STORAGE_PROJECTS_KEY, JSON.stringify(data)); } catch (_e) {}
         return data;
       }
     } catch (_e) {
-      console.warn('Supabase fetch failed, using fallback/cached projects');
+      console.warn('Supabase fetch failed, checking local cache');
     }
   }
 
-  return cachedProjects && cachedProjects.length > 0 ? cachedProjects : SEED_PROJECTS;
+  // If Supabase is disabled or failed, return cached list if explicitly set (even if empty []), otherwise seed data
+  return Array.isArray(cachedProjects) ? cachedProjects : SEED_PROJECTS;
 };
 
 export const getFeaturedProjects = async () => {
   const all = await getProjects();
-  return all.filter(p => p.is_featured);
+  return Array.isArray(all) ? all.filter(p => p.is_featured) : [];
 };
 
 export const getBlogPosts = async ({ onlyPublished = true } = {}) => {
@@ -146,16 +146,16 @@ export const getBlogPosts = async ({ onlyPublished = true } = {}) => {
       let query = supabase.from('blog_posts').select('*').order('created_at', { ascending: false });
       if (onlyPublished) query = query.eq('published', true);
       const { data, error } = await query;
-      if (!error && data && data.length > 0) {
+      if (!error && Array.isArray(data)) {
         try { localStorage.setItem(LOCAL_STORAGE_BLOG_KEY, JSON.stringify(data)); } catch (_e) {}
         return data;
       }
     } catch (_e) {
-      console.warn('Supabase fetch failed, using fallback/cached blog posts');
+      console.warn('Supabase fetch failed, checking local cache');
     }
   }
 
-  const list = cachedPosts && cachedPosts.length > 0 ? cachedPosts : SEED_BLOG_POSTS;
+  const list = Array.isArray(cachedPosts) ? cachedPosts : SEED_BLOG_POSTS;
   return onlyPublished ? list.filter(p => p.published) : list;
 };
 
@@ -171,7 +171,7 @@ export const getBlogPostBySlug = async (slug) => {
     } catch (_e) {}
   }
   const all = await getBlogPosts({ onlyPublished: false });
-  return all.find(p => p.slug === slug) || null;
+  return Array.isArray(all) ? (all.find(p => p.slug === slug) || null) : null;
 };
 
 // CRUD API helpers for Admin panel

@@ -143,8 +143,19 @@ export const AdminProjectsManager = () => {
     const target = projects.find(p => p.id === id);
     if (isLiveSupabase) {
       try {
-        await supabase.from('projects').delete().eq('id', id);
-      } catch (_e) {}
+        const { error } = await supabase.from('projects').delete().eq('id', id);
+        if (error) {
+          console.error('Supabase delete error:', error);
+          setActionStatus({ type: 'error', msg: `Database error: ${error.message}` });
+          setTimeout(() => setActionStatus({ type: '', msg: '' }), 5000);
+          return;
+        }
+      } catch (err) {
+        console.error('Supabase delete exception:', err);
+        setActionStatus({ type: 'error', msg: `Exception deleting project from database.` });
+        setTimeout(() => setActionStatus({ type: '', msg: '' }), 5000);
+        return;
+      }
     }
     const filtered = projects.filter(p => p.id !== id);
     setProjects(filtered);

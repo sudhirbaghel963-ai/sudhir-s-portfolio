@@ -151,8 +151,19 @@ export const AdminBlogManager = () => {
     const target = posts.find(p => p.id === id);
     if (isLiveSupabase) {
       try {
-        await supabase.from('blog_posts').delete().eq('id', id);
-      } catch (_e) {}
+        const { error } = await supabase.from('blog_posts').delete().eq('id', id);
+        if (error) {
+          console.error('Supabase delete error:', error);
+          setActionStatus({ type: 'error', msg: `Database error: ${error.message}` });
+          setTimeout(() => setActionStatus({ type: '', msg: '' }), 5000);
+          return;
+        }
+      } catch (err) {
+        console.error('Supabase delete exception:', err);
+        setActionStatus({ type: 'error', msg: `Exception deleting article from database.` });
+        setTimeout(() => setActionStatus({ type: '', msg: '' }), 5000);
+        return;
+      }
     }
     const filtered = posts.filter(p => p.id !== id);
     setPosts(filtered);
